@@ -1,4 +1,9 @@
-# Wi-FiDAR - Wireless Recon Suite
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/c8ae8060-f92a-46f2-92fb-d80ae271a6b7", width="300", height="300">
+</p>
+
+<h1 align="center"> Wi-FiDAR - Wireless Recon Suite </h1>
 
 Wi-FiDAR is a passive 802.11 recon tool with a native desktop dashboard. It
 listens to Wi-Fi beacons and probe responses, decodes what they advertise, and
@@ -191,5 +196,14 @@ leaves the machine outside a live query.
 - **Live capture needs root and a monitor-capable adapter.** Channel
   availability still depends on the adapter and regulatory domain; DFS 5 GHz
   channels may be passive-only.
+
+  ### TESTED ON FOLLOWING
+* Kali Linux 
+* Parrot OS
+* Ubuntu
+  
+## Legal Disclaimer
+
+This tool is intended for educational and security research purposes only. Unauthorized usage may be illegal in your jurisdiction. The author is not responsible for any misuse of this tool.
 
 
